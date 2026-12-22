@@ -1,0 +1,101 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf, ItalicFont=lmroman10-italic.otf, BoldItalicFont=lmroman10-bolditalic.otf, Ligatures={NoCommon, TeXOff}, Kerning=Off]
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+
+\geometry{left=0.65in, right=0.65in, top=0.5in, bottom=0.5in}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0in}
+\pagestyle{empty}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
+
+\hypersetup{colorlinks=true, urlcolor=black, pdfborder={0 0 0}, pdftitle={<<FULL NAME>> Resume}, pdfauthor={<<FULL NAME>>}}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+
+\newcommand{\resumeJob}[3]{%
+  \vspace{4pt}%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \small #2 \\
+    \textit{\small #3} & \\
+  \end{tabular*}%
+  \vspace{-2pt}%
+}
+
+\setlist[itemize]{itemsep=1.5pt, topsep=3pt, parsep=0pt, leftmargin=14pt, label=\textbullet}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\textbf{<<FULL NAME>>}}\\[4pt]
+  \small
+  <<City>>, <<State>>, Brazil\quad|\quad
+  <<email@example.com>>\quad|\quad
+  <<+55 00 00000-0000>>\\[2pt]
+  \href{https://linkedin.com/in/<<your-handle>>}{linkedin.com/in/<<your-handle>>}\quad|\quad
+  \href{https://github.com/<<your-user>>}{github.com/<<your-user>>}
+\end{center}
+
+\vspace{2pt}
+
+\section{Summary}
+
+<<Three to four lines. Who you are professionally, years of experience, the domain you work in, your strongest result with a number, and the kind of role you are targeting. Mirror the job title from the job description.>>
+
+\section{Technical Skills}
+
+\small
+\textbf{Programming Languages:} <<Language 1, Language 2, Language 3>> \\[2pt]
+\textbf{Backend:} <<Framework, Database, Tool>> \\[2pt]
+\textbf{Frontend:} <<Framework, Library, Tool>> \\[2pt]
+\textbf{Cloud \& DevOps:} <<Cloud provider (services), Docker, CI/CD tool, Git>> \\[2pt]
+\textbf{Testing:} <<Test tool 1, Test tool 2>>
+\normalsize
+
+\section{Professional Experience}
+
+\resumeJob{<<Job Title>>}{<<Mon YYYY to Present>>}{<<Company Name>>}
+\begin{itemize}\small
+  \item <<Action verb + what you built or did + how (technologies) + measurable result>>
+  \item <<Action verb + what you built or did + how (technologies) + measurable result>>
+  \item <<Action verb + what you built or did + how (technologies) + measurable result>>
+\end{itemize}
+
+\resumeJob{<<Job Title>>}{<<Mon YYYY to Mon YYYY>>}{<<Company Name>>}
+\begin{itemize}\small
+  \item <<Action verb + what you built or did + how (technologies) + measurable result>>
+  \item <<Action verb + what you built or did + how (technologies) + measurable result>>
+\end{itemize}
+
+\section{Projects}
+
+\resumeJob{<<Project Name>>}{<<YYYY>>}{\href{https://<<project-url>>}{<<project-url>>}}
+\begin{itemize}\small
+  \item <<What it does, the stack, and a number: users, stars, requests, time saved>>
+\end{itemize}
+
+\section{Education}
+
+\resumeJob{<<Bachelor of Science in Computer Science>>}{<<YYYY>>}{<<University Name, City, Brazil>>}
+
+\vspace{4pt}
+
+\section{Certifications}
+\small
+<<Certification Name (Issuer)>>
+\normalsize
+
+\section{Languages}
+\small
+\textbf{English:} <<Professional working proficiency>>\\
+\textbf{Portuguese:} Native
+\normalsize
+
+\end{document}

@@ -1,0 +1,7 @@
+.venv/
+*.aux
+*.log
+*.out
+*.xdv
+/resume.pdf
+/badtest/

@@ -1,0 +1,104 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf, ItalicFont=lmroman10-italic.otf, BoldItalicFont=lmroman10-bolditalic.otf, Ligatures={NoCommon, TeXOff}, Kerning=Off]
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+
+\geometry{left=0.65in, right=0.65in, top=0.5in, bottom=0.5in}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0in}
+\pagestyle{empty}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
+
+\hypersetup{colorlinks=true, urlcolor=black, pdfborder={0 0 0}, pdftitle={Alex Souza Resume}, pdfauthor={Alex Souza}}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+
+\newcommand{\resumeJob}[3]{%
+  \vspace{4pt}%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \small #2 \\
+    \textit{\small #3} & \\
+  \end{tabular*}%
+  \vspace{-2pt}%
+}
+
+\setlist[itemize]{itemsep=1.5pt, topsep=3pt, parsep=0pt, leftmargin=14pt, label=\textbullet}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\textbf{Alex Souza}}\\[4pt]
+  \small
+  Curitiba, PR, Brazil\quad|\quad
+  alex.souza@example.com\quad|\quad
+  +55 41 90000-0000\\[2pt]
+  \href{https://linkedin.com/in/example-alex-souza}{linkedin.com/in/example-alex-souza}\quad|\quad
+  \href{https://github.com/example-alex}{github.com/example-alex}
+\end{center}
+
+\vspace{2pt}
+
+\section{Summary}
+
+Backend Engineer with 4 years building APIs and data pipelines for e-commerce and logistics companies, focused on Node.js, TypeScript and PostgreSQL on AWS. Cut checkout latency by 45\% and led the migration of a monolith into 6 services handling 2 million requests per day. Open to remote roles in US and European time zones.
+
+\section{Technical Skills}
+
+\small
+\textbf{Programming Languages:} TypeScript, JavaScript, Python, SQL \\[2pt]
+\textbf{Backend:} Node.js, NestJS, Express, PostgreSQL, Redis, RabbitMQ, REST APIs \\[2pt]
+\textbf{Frontend:} React, Next.js, Tailwind CSS \\[2pt]
+\textbf{Cloud \& DevOps:} AWS (Lambda, ECS, S3, SQS), Docker, Terraform, GitHub Actions, Git \\[2pt]
+\textbf{Testing:} Jest, Supertest, Playwright
+\normalsize
+
+\section{Professional Experience}
+
+\resumeJob{Backend Engineer}{Mar 2023 to Present}{Example Logistics}
+\begin{itemize}\small
+  \item Split a Node.js monolith into 6 NestJS services on AWS ECS, serving 2 million requests per day with 99.95\% uptime over the last 12 months
+  \item Reduced checkout API p95 latency from 820 ms to 450 ms (45\%) by adding Redis caching and rewriting 14 slow PostgreSQL queries
+  \item Built an event-driven order pipeline with RabbitMQ and SQS that processes 30,000 orders per day and replaced a nightly batch job
+  \item Raised test coverage of the payments module from 38\% to 85\% with Jest and Supertest, cutting production incidents in that module from 9 to 2 per quarter
+  \item Mentor 2 junior engineers through weekly code reviews and pair programming sessions
+\end{itemize}
+
+\resumeJob{Full Stack Developer}{Jan 2021 to Feb 2023}{Example Commerce}
+\begin{itemize}\small
+  \item Developed a React and Next.js storefront for 40 small retailers, increasing average mobile conversion by 18\% after the redesign
+  \item Created a TypeScript integration with 3 shipping carriers that automated label generation and saved the support team about 20 hours per week
+  \item Set up CI/CD with GitHub Actions and Docker, cutting deploy time from 40 minutes to 8 minutes
+\end{itemize}
+
+\section{Projects}
+
+\resumeJob{Open Source Rate Limiter}{2024}{\href{https://github.com/example-alex/rate-limiter}{github.com/example-alex/rate-limiter}}
+\begin{itemize}\small
+  \item Redis-backed rate limiting middleware for Express and NestJS, published on npm with 1,200 weekly downloads
+\end{itemize}
+
+\section{Education}
+
+\resumeJob{Bachelor of Science in Computer Science}{2020}{Example Federal University, Curitiba, Brazil}
+
+\vspace{4pt}
+
+\section{Certifications}
+\small
+AWS Certified Developer, Associate (Amazon Web Services)
+\normalsize
+
+\section{Languages}
+\small
+\textbf{English:} Professional working proficiency (C1)\\
+\textbf{Portuguese:} Native
+\normalsize
+
+\end{document}
